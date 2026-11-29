@@ -13,7 +13,7 @@ Versions with `-rc` are release candidates for testing. Do not use them with rea
 
 ## Install
 
-- **Windows:** run the file. It is not signed, so Windows warns you: choose **More info**, then **Run anyway**. Where Smart App Control is on, it cannot be installed.
+- **Windows:** run the file. It is not signed, so Windows warns you: choose **More info**, then **Run anyway**.
 - **Ubuntu:** `sudo apt install ./kanakkuapp_<version>_amd64.deb`
 
 ## Check a download
@@ -22,5 +22,3 @@ Compare the file's SHA-256 with its line in `SHA256SUMS`.
 
 - Windows: `Get-FileHash <file>`
 - Ubuntu: `sha256sum --check --ignore-missing SHA256SUMS`
-
-The "Source code" links on a release hold only this page.
